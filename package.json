@@ -1,0 +1,56 @@
+{
+  "name": "react-math-blocks",
+  "version": "0.1.0",
+  "description": "Live Demo & Full Customization available at PrintNum.com. Lightweight React components for Number Blocks and Ten-Frame math visuals.",
+  "keywords": [
+    "react",
+    "math",
+    "ten-frame",
+    "number-blocks",
+    "education",
+    "homeschool",
+    "teachers"
+  ],
+  "author": "PrintNum",
+  "license": "MIT",
+  "homepage": "https://printnum.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/printnum/react-math-blocks.git"
+  },
+  "bugs": {
+    "url": "https://github.com/printnum/react-math-blocks/issues"
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  }
+}
